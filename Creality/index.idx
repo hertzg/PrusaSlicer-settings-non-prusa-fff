@@ -1,4 +1,5 @@
 min_slic3r_version = 2.9.1-alpha0
+1.2.0 Add 0.8 mm and 1.0 mm nozzle support for Ender-3 Pro; introduce MEGACHUNKY (0.60 mm) and ULTRACHUNKY (0.75 mm) layer-height tiers. New big-nozzle print profiles cap max_volumetric_speed (10 / 8 mm^3/s) so stock MK8 PTFE-lined hot ends won't be pushed past their physical flow ceiling. Layer heights above 0.44 mm and nozzles above 0.6 mm are out of Creality's published spec for the Ender-3 Pro -- an all-metal heatbreak and dual-gear extruder are strongly recommended for reliable use.
 1.1.0 Extruder clearance moved to printer settings.
 min_slic3r_version = 2.8.0-alpha0
 1.0.0 Updated for PS2.8.0.
